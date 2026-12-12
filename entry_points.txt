@@ -1,0 +1,2 @@
+[console_scripts]
+finpilot = finpilot.cli:main
