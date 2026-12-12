@@ -1,12 +1,2 @@
-__pycache__/
-*.py[cod]
-.venv/
-*.db
-*.sqlite
-.env
-.pytest_cache/
-dist/
-build/
-*.egg-info/
-uploads/
-exports/
+# Created by pytest automatically.
+*
