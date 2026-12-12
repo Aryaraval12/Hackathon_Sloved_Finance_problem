@@ -1,0 +1,15 @@
+Date,Profile,Merchant,Description,Category,Gross Amount,Deductible Rate,Deductible Amount,Receipt Attached
+2026-10-05,business,Amazon Web Services Cloud,AMAZON WEB SERVICES CLOUD,Software & Cloud,13775.0,1.0,13775.0,No
+2026-10-08,business,Figma Pro Subscription,FIGMA PRO SUBSCRIPTION,Software & Cloud,4275.0,1.0,4275.0,No
+2026-10-12,business,Staples Office Supplies,STAPLES OFFICE SUPPLIES #412,Office & Equipment,12198.0,1.0,12198.0,Yes
+2026-10-18,business,Client Meal,CLIENT LUNCH BLUE BOTTLE,Business Meals (50%),6080.0,0.5,3040.0,Yes
+2026-11-05,business,Amazon Web Services Cloud,AMAZON WEB SERVICES CLOUD,Software & Cloud,14440.0,1.0,14440.0,No
+2026-11-08,business,Figma Pro Subscription,FIGMA PRO SUBSCRIPTION,Software & Cloud,4275.0,1.0,4275.0,No
+2026-11-14,business,Delta Air Lines Client Trip,DELTA AIR LINES CLIENT TRIP,Business Travel,39216.0,1.0,39216.0,Yes
+2026-11-20,business,Contractor Payment Jason Dev,CONTRACTOR PAYMENT JASON DEV,Contractor Payments,90250.0,1.0,90250.0,No
+2026-11-23,personal,Cvs Pharmacy,CVS PHARMACY,Healthcare & Medical,5529.0,1.0,5529.0,No
+2026-12-05,business,Amazon Web Services Cloud,AMAZON WEB SERVICES CLOUD,Software & Cloud,25460.0,1.0,25460.0,Yes
+2026-12-08,business,Figma Pro Subscription,FIGMA PRO SUBSCRIPTION,Software & Cloud,4275.0,1.0,4275.0,No
+2026-12-08,business,Figma Pro Subscription,FIGMA PRO SUBSCRIPTION,Software & Cloud,4275.0,1.0,4275.0,No
+2026-12-10,business,Apple Store Business Adapter,APPLE STORE BUSINESS ADAPTER,Office & Equipment,8455.0,1.0,8455.0,No
+2026-12-11,personal,Wikimedia Charitable Donation,WIKIMEDIA CHARITABLE DONATION,Charitable Giving,7125.0,1.0,7125.0,No
