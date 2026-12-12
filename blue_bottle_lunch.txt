@@ -1,0 +1,5 @@
+Merchant: Blue Bottle Client Lunch
+Date: 2026-10-18
+Subtotal: Rs. 4,987.50
+Tax: Rs. 522.50
+Total: Rs. 5,510.00

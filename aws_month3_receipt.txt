@@ -1,0 +1,4 @@
+Merchant: Amazon Web Services
+Date: 2026-12-05
+EC2 & RDS Production Usage   Rs. 25,460.00
+Total: Rs. 25,460.00
