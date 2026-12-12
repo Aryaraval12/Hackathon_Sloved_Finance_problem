@@ -1,0 +1,8 @@
+[
+  "tests/test_finpilot.py::test_deduplication_and_learned_rules",
+  "tests/test_finpilot.py::test_demo_autopilot_pipeline",
+  "tests/test_finpilot.py::test_fastapi_endpoints",
+  "tests/test_finpilot.py::test_image_receipt_fallback_parsing",
+  "tests/test_finpilot.py::test_invoice_followup_tiers",
+  "tests/test_finpilot.py::test_order_sales_csv_and_friendly_upload_errors"
+]
